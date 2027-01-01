@@ -1,0 +1,5 @@
+version: 2
+registries:
+  proxy:
+    type: npm-registry
+    url: https://pkgs.nathanv.app/npm
