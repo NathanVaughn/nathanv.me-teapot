@@ -3,3 +3,11 @@ registries:
   proxy:
     type: npm-registry
     url: https://pkgs.nathanv.app/npm
+updates:
+  - package-ecosystem: npm
+    directory: /
+    registries:
+      - proxy
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
